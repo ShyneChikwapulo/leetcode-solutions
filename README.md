@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/ShyneChikwapulo/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/ShyneChikwapulo/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0053-maximum-subarray](https://github.com/ShyneChikwapulo/leetcode-solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/ShyneChikwapulo/leetcode-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShyneChikwapulo/leetcode-solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/ShyneChikwapulo/leetcode-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
